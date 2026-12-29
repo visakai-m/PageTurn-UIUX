@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UI/UX Milestone 2 style tile for a fictional college book exchange experience.">
+  <title>PageTurn — UI/UX Style Tile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="PageTurn home"><span class="brand-mark">P</span> PageTurn</a>
+    <span class="milestone">UI/UX · MILESTONE 02</span>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">A simple book-exchange experience</p>
+      <h1>Good books deserve<br><span>another chapter.</span></h1>
+      <p class="intro-copy">A small visual style tile for a fictional college book-exchange platform.</p>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading"><span class="number">01</span><div><h2>Fictional user snapshot</h2><p>Assumptions for this exercise — not based on user research.</p></div></div>
+      <div class="user-grid">
+        <article class="user-card">
+          <span class="tag">FICTIONAL ASSUMPTION · USER GOAL</span>
+          <h3>Find a useful second-hand textbook</h3>
+          <p>A college learner wants to browse available second-hand books, understand a listing and request a book without a complicated process.</p>
+        </article>
+        <article class="user-card needs">
+          <span class="tag">FICTIONAL ASSUMPTION · NEED 01</span>
+          <h3>Clear listing information</h3>
+          <p>Needs to see the book title, condition, price and availability before making a decision.</p>
+        </article>
+        <article class="user-card needs">
+          <span class="tag">FICTIONAL ASSUMPTION · NEED 02</span>
+          <h3>A simple request process</h3>
+          <p>Needs an easy-to-understand way to request a book and know what happens next.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading"><span class="number">02</span><div><h2>Colour roles</h2><p>Three purposeful colours keep the interface consistent.</p></div></div>
+      <div class="colour-grid">
+        <article class="swatch-card">
+          <div class="swatch primary"></div><div class="swatch-info"><h3>Primary</h3><p>Deep forest green</p><code>#245B4A</code><small>Primary actions and key highlights</small></div>
+        </article>
+        <article class="swatch-card">
+          <div class="swatch background"></div><div class="swatch-info"><h3>Background</h3><p>Warm ivory</p><code>#F7F5EF</code><small>Main page and section backgrounds</small></div>
+        </article>
+        <article class="swatch-card">
+          <div class="swatch accent"></div><div class="swatch-info"><h3>Accent</h3><p>Soft terracotta</p><code>#D98768</code><small>Small highlights and decorative details</small></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading"><span class="number">03</span><div><h2>Typography</h2><p>One readable typeface for headings and body text.</p></div></div>
+      <div class="type-sample">
+        <div><span class="tag">FONT FAMILY</span><h3>Inter</h3><p>Regular · Medium · Semi-bold · Bold</p></div>
+        <div class="type-preview"><h2>Find your next read.</h2><p>Browse books, explore listings and request a copy with confidence.</p></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading"><span class="number">04</span><div><h2>Button states & contrast</h2><p>Compare the normal and disabled states.</p></div></div>
+      <div class="button-demo">
+        <article class="button-state"><span class="tag">NORMAL STATE</span><button class="request-button">Request this book</button><p>Available for interaction</p></article>
+        <article class="button-state"><span class="tag">DISABLED STATE</span><button class="request-button" disabled>Request this book</button><p>Unavailable until requirements are met</p></article>
+      </div>
+      <div class="contrast">
+        <h3>Text contrast check</h3>
+        <div class="contrast-row"><span class="sample dark-on-light">Aa</span><div><strong>#245B4A on #F7F5EF</strong><p>Approx. 7.1:1 · Passes WCAG AA for normal text.</p></div><span class="pass">PASS</span></div>
+        <div class="contrast-row"><span class="sample white-on-green">Aa</span><div><strong>#FFFFFF on #245B4A</strong><p>Approx. 7.6:1 · Passes WCAG AA for normal text.</p></div><span class="pass">PASS</span></div>
+        <p class="note">Contrast ratios are calculated for the listed foreground/background pairs. Disabled controls are exempt from WCAG text contrast requirements; keep their state visually clear and do not rely on colour alone.</p>
+      </div>
+    </section>
+
+    <section class="panel worksheet">
+      <div class="section-heading"><span class="number">05</span><div><h2>SVG worksheet</h2><p>Import the supplied worksheet to complete the original exercise.</p></div></div>
+      <p>Place the supplied SVG file in <code>assets/</code>, then open it in Figma or another SVG-compatible editor. Keep an untouched copy and edit a duplicate.</p>
+      <p class="placeholder">SVG worksheet not included in this repository yet.</p>
+    </section>
+
+    <footer><span>PageTurn · Fictional UI/UX exercise</span><span>Designed for learning, not a live service.</span></footer>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>
